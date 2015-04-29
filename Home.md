@@ -5,6 +5,7 @@ The user documentation has moved to [http://selendroid.io](http://selendroid.io)
 Selendroid framework developers:
 
 * [AndroidAtoms](https://github.com/selendroid/selendroid/wiki/AndroidAtoms)
+* [Debugging-Selendroid-standalone-Server](https://github.com/selendroid/selendroid/wiki/Debugging-Selendroid-standalone-Server)
 * [JSONWire Protocol](https://github.com/selendroid/selendroid/wiki/JSON-Wire-Protocol:-Supported-Methods)
 * [Selendroid Protocol Extensions](https://github.com/selendroid/selendroid/wiki/Selendroid-Protocol-Extension)
 * [Releasing to Maven Central](https://github.com/selendroid/selendroid/wiki/Release-It)
