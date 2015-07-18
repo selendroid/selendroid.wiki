@@ -15,6 +15,10 @@ mvn source:jar javadoc:jar -P sign deploy
 After all artifacts has been uploaded, you have to approve the relase in nexus repository manager:
 
 - sign into nexus: https://oss.sonatype.org/
+- click on `Staging Repositories`
+- find the entry starting with `ioselendroid`
+- select the line and press the `Close` button (which means the release will be verified).
+- select the line again and press the `Release` button ( which means the release will published to maven central.
 
 ##Prepare the next release
 
