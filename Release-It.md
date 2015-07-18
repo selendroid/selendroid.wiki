@@ -21,3 +21,9 @@ After all artifacts has been uploaded, you have to approve the relase in nexus r
 - Change all version numbers in pom files ( version number++  plus `-SNAPSHOT`)
 - run `mvn clean install`
 - commit changes in pom files and generated AndroidManifest.xml files.
+
+##Update Documentation
+
+- `git clone https://github.com/selendroid/selendroid.io.git`
+- update version number in file: https://github.com/selendroid/selendroid.io/blob/master/_config/site.yml
+- release the documentation as described [here](https://github.com/selendroid/selendroid/wiki/Releasing-Documentation)
