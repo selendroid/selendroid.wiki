@@ -1,9 +1,8 @@
 ##Prepare the release:
 
 - update changelog
-- Change all version numbers in pom files (remove `-SNAPSHOT`)
+- Change the [version number](https://github.com/selendroid/selendroid/blob/master/properties.gradle#L3) (remove `-SNAPSHOT`)
 - run `gradle clean build`
-- commit changes in pom and generated AndroidManifest.xml files.
 
 ##Do the deploy 
 
