@@ -8,7 +8,7 @@
 
 to publish the release artifacts to jcenter use the command:
 ```sh
-    //( where <username> and <key> are bintray account's username and API key).
+    // <username> and <key> are bintray account's username and API key
     gradle -PbintrayUser=<username> -PbintrayKey=<key> clean bintrayUpload.
 ```
 
