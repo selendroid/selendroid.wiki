@@ -2,10 +2,18 @@
 
 - update changelog
 - Change all version numbers in pom files (remove `-SNAPSHOT`)
-- run `mvn clean install`
+- run `gradle clean build`
 - commit changes in pom and generated AndroidManifest.xml files.
 
-##Do the deploy:
+##Do the deploy 
+
+to publish the release artifacts to jcenter use the command:
+```sh
+    //( where <username> and <key> are bintray account's username and API key).
+    gradle -PbintrayUser=<username> -PbintrayKey=<key> clean bintrayUpload.
+```
+
+##Do the deploy (deprecated way using sonatype and maven):
 
 ```
 mvn source:jar javadoc:jar -P sign deploy
